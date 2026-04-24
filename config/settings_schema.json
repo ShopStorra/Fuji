@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Colors",
+    "settings": [
+      {
+        "id": "color-primary",
+        "type": "color",
+        "label": "Primary",
+        "default": "#7c3aed"
+      },
+      {
+        "id": "color-bg",
+        "type": "color",
+        "label": "Background",
+        "default": "#0f0f0f"
+      },
+      {
+        "id": "color-text",
+        "type": "color",
+        "label": "Text",
+        "default": "#e5e5e5"
+      }
+    ]
+  }
+]

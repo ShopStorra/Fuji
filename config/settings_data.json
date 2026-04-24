@@ -1,0 +1,17 @@
+{
+  "current": "default",
+  "presets": {
+    "default": {
+      "name": "Default",
+      "color-primary": "#7c3aed",
+      "color-bg": "#0f0f0f",
+      "color-surface": "#1a1a1a",
+      "color-text": "#e5e5e5",
+      "color-muted": "#9ca3af",
+      "color-border": "#2a2a2a",
+      "color-card-bg": "#1a1a1a",
+      "font-heading": "'Inter', system-ui, sans-serif",
+      "font-body": "'Inter', system-ui, sans-serif"
+    }
+  }
+}

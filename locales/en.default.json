@@ -1,0 +1,88 @@
+{
+  "general": {
+    "store_name": "Storra storefront",
+    "loading": "Loading…",
+    "view_all": "View all",
+    "back": "Back",
+    "close": "Close",
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "save": "Save",
+    "empty_state": "Nothing here yet."
+  },
+  "navigation": {
+    "home": "Home",
+    "store": "Store",
+    "cart": "Cart",
+    "account": "Account",
+    "support": "Support",
+    "sign_in": "Sign in",
+    "sign_out": "Sign out"
+  },
+  "store": {
+    "packages_heading": "Packages",
+    "categories_heading": "Categories",
+    "featured_heading": "Featured",
+    "no_packages": "No packages available yet.",
+    "price": "Price",
+    "add_to_cart": "Add to cart",
+    "buy_now": "Buy now",
+    "sold_out": "Sold out",
+    "sale": "Sale"
+  },
+  "package": {
+    "description_heading": "About this package",
+    "included_heading": "Included perks",
+    "back_to_store": "Back to store"
+  },
+  "cart": {
+    "heading": "Your cart",
+    "empty": "Your cart is empty.",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "total": "Total",
+    "checkout": "Checkout",
+    "remove": "Remove",
+    "quantity": "Quantity",
+    "items": {
+      "one": "1 item",
+      "other": "{count} items"
+    }
+  },
+  "checkout": {
+    "heading": "Checkout",
+    "email_label": "Email",
+    "username_label": "Minecraft username",
+    "payment_method_label": "Payment method",
+    "place_order": "Place order",
+    "secure_checkout_note": "Payments processed by the store owner's payment gateway — Storra never sees your card details."
+  },
+  "account": {
+    "heading": "My account",
+    "orders_heading": "Your orders",
+    "no_orders": "No orders yet.",
+    "request_magic_link": "Email me a secure sign-in link",
+    "magic_link_sent": "Check your email for a sign-in link."
+  },
+  "tickets": {
+    "heading": "Support",
+    "create_tab": "New ticket",
+    "lookup_tab": "Check status",
+    "subject_label": "Subject",
+    "message_label": "Message",
+    "submit_ticket": "Submit ticket",
+    "ticket_created": "Ticket created — save the ID above.",
+    "no_tickets": "No tickets found for that email."
+  },
+  "thank_you": {
+    "heading": "Thank you!",
+    "body": "Your order has been received. We're delivering now — check your game for rewards.",
+    "continue_shopping": "Continue shopping"
+  },
+  "footer": {
+    "powered_by": "Powered by Storra",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  }
+}

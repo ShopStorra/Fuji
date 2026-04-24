@@ -1,0 +1,35 @@
+{
+  "manifest_version": 1,
+  "name": "Fuji",
+  "slug": "fuji",
+  "description": "Blank Fuji template — build your storefront with sections. Migrated from src/server/themes/fuji.ts on 2026-04-23.",
+  "version": "1.0.0",
+  "engine_version": "1",
+  "filter_api_version": "1",
+  "author": {
+    "slug": "storra",
+    "name": "Storra"
+  },
+  "supports": [
+    "minecraft"
+  ],
+  "requires": [],
+  "default_color_scheme": "default",
+  "color_schemes": [
+    {
+      "slug": "default",
+      "name": "Default",
+      "variables": {
+        "color-primary": "#7c3aed",
+        "color-bg": "#0f0f0f",
+        "color-surface": "#1a1a1a",
+        "color-text": "#e5e5e5",
+        "color-muted": "#9ca3af",
+        "color-border": "#2a2a2a",
+        "color-card-bg": "#1a1a1a",
+        "font-heading": "'Inter', system-ui, sans-serif",
+        "font-body": "'Inter', system-ui, sans-serif"
+      }
+    }
+  ]
+}
