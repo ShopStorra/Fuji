@@ -3,7 +3,7 @@
   "name": "Fuji",
   "slug": "fuji",
   "description": "Blank Fuji template — build your storefront with sections. Migrated from src/server/themes/fuji.ts on 2026-04-23.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "engine_version": "1",
   "filter_api_version": "1",
   "author": {
